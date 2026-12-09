@@ -1,0 +1,13 @@
+node_modules
+dist
+public/assets
+public/ic3-spark
+*.tsbuildinfo
+public/shop-cinematic
+public/admin-cinematic
+public/logistics-course
+public/logistics-home
+public/assignments-cinematic
+public/attempt-cinematic
+.env
+.env.*
